@@ -1,0 +1,16 @@
+{
+  "name": "lasagra-restaurant",
+  "version": "2.0.0",
+  "private": true,
+  "description": "La SAGRA — Italian Kitchen & Wine (Uralsk)",
+  "scripts": {
+    "start": "node server.js",
+    "build:css": "tailwindcss -i ./css/tailwind-input.css -o ./css/tailwind.css --minify",
+    "build:images": "node scripts/optimize-images.js",
+    "build": "npm run build:images && npm run build:css"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5",
+    "tailwindcss": "^3.4.17"
+  }
+}
